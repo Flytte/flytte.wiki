@@ -11,7 +11,7 @@ Right now it is only possible to use Flytte with [Sphinx](https://developer.parr
 > `sudo apt-get install ros-\<rosdistro\>-rosbridge-server`
 
 ### Bebop Autonomy
-[Installation](https://bebop-autonomy.readthedocs.io/en/latest/installation.html)
+[How to install](https://bebop-autonomy.readthedocs.io/en/latest/installation.html)
 
 ### Web Video Server
 [ROS Wiki](http://wiki.ros.org/web_video_server)
@@ -22,7 +22,7 @@ _OpenCV3 needs to be installed in the system_
 > `sudo apt-get install ros-\<rosdistro\>-web-video-server`
 
 ### Sphinx
-[Installation](https://developer.parrot.com/docs/sphinx/installation.html)
+[How to install](https://developer.parrot.com/docs/sphinx/installation.html)
 
 [How to use](https://developer.parrot.com/docs/sphinx/firststep.html)
 
