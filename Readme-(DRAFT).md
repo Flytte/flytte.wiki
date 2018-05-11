@@ -45,5 +45,13 @@ _The default name of the network interface is_ `eth0`_. To know more, look [here
 5. Start the Bebop Autonomy driver
 > `roslaunch bebop_driver bebop_node.launch`
 
-6. Start the application
+6. Start the Flytte backend
 > `roslaunch drone_app drone_app.launch`
+
+7. Open Flytte in the browser
+
+You don't really need a web server for this. Just open the `index.html` file.
+> `file:///<frontend folder>/index.html`
+
+_Note that Flytte has a special mode for a simulated environment. In this mode the virtual camera in the simulator is used instead of the real one on the client. To start Flytte in simulation mode simple add_ `?simulation` _after the URL._
+> `file:///<frontend folder>/index.html?simulation`
