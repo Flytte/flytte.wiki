@@ -1,4 +1,8 @@
-## Dependancies
+Flytte has the goal of to improve the user experience by controlling the drones from the 3rd person point of view. For this purpose, it uses the declarative control approach. The system combines an intuitive user interface based on Augmented Reality techniques, Artificial Neural Networks that are responsible for online drone's pose detection and ROS-based core unit.
+
+Right now it is only possible to use Flytte with [Sphinx](https://developer.parrot.com/docs/sphinx/index.html), which is a simulator for [Parrot](https://www.parrot.com/) drones.
+
+# Dependencies
 
 ### Rosbridge
 [ROS Wiki](http://wiki.ros.org/rosbridge_suite)
@@ -22,7 +26,7 @@ _OpenCV3 needs to be installed in the system_
 
 [How to use](https://developer.parrot.com/docs/sphinx/firststep.html)
 
-## How to start
+# How to start
 1. Move to the root directory of the repository
 > `cd <repo>`
 2. Start the simulator
