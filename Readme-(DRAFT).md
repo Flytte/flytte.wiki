@@ -19,6 +19,7 @@ _OpenCV3 needs to be installed in the system_
 
 ### Sphinx
 [Installation](https://developer.parrot.com/docs/sphinx/installation.html)
+
 [How to use](https://developer.parrot.com/docs/sphinx/firststep.html)
 
 ## How to start
